@@ -1,0 +1,12 @@
+* Thus far many site owners have relied solely on their user experience / visual elements created by a plugin 
+* when choosing which of the many plugins fulfilling a particular function to install.
+* We aim to change that.
+* DPT seeks to allow website admins / owners to make more informed choices when comparing plugins 
+* by facilitating plugin developers' ability to disclose what information is collected from their site and / or their users
+* in a format that makes it understandable for an average user.
+* DPT aims to do this by rationally standardizing privacy options within the WordPress ecosystem.
+* DPT was developed with the hope of leveraging unrealized synergies.
+* DPT does not directly address https://core.trac.wordpress.org/ticket/48486 which only addresses an additional tab to the plugin page on the WordPress.org repository; 
+* however, it does seek to compliment it.
+* DPT does not seek to replace the Consent API, however, it does seek to compliment it.
+* DPT hopes to assist in implementing sensible guidelines for plugins to advertise premium offerings.
